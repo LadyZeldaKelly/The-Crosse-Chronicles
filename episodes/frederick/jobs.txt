@@ -84,3 +84,17 @@ p16 session vioVhJA9N9xDKWJaaFnP 190
 p15 session NIZ3reO8fHs3twBWcFEO 433 (witch+vampire ref)
 # remakes total: test 433 + 3,358 = 3,791 (approved ~4,000)
 p14 remake (no banners, user-approved) session 01OGj5qlkqENxB8oj3tC 190 -> images total 3,981
+# 12 new shots (user-approved ~4,000): refs family NTWEmK4cfwhaLqZHRuHn node dYAijv6dM4AG0rLio9TE; spirit PDKE37WFcSW6DwhzpRBw node yu6RhpDoPECFYOYRhhjo
+n01-supper 6OnfRLsn8BaQBr85NKMZ 433
+n02-wooden-sword D03CVtMclvCoLXq4sXcL 433
+n03-shoulders a7ly7vzg0cm9Am0uAVSn 433
+n04-farewell LPMnpcfNxp2j6JJUG7z7 433
+n05-march pcNjb92pG7CVREqgh5Dq 190
+n06-ruined-village qjW94cs8W5tOYVVg3htB 190
+n07-graves jck8mAqxzbTwJN2sHHYy 433
+n08-war-council 2c6VAGifX8vyB7G8EHc1 433
+n09-witch-hands QunPiYcblJZYh7XtgyW5 190
+n10-crypt eSUpixrpP4AECdTqfQHT 190
+n11-spirit-manor XaJNawesyxTBIzYevu7Z 433
+n12-empty-cottage oB65f0cgxScfkAt8wSzI 190
+# subtotal 3,981
