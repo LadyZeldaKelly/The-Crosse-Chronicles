@@ -76,7 +76,8 @@ for a, b, name, gain in AMB:
 
 voice = load("work/dialogue.wav", 1)
 voice = np.pad(voice, ((0, max(0, len(t) - len(voice))), (0, 0)))[: len(t)]
-mixed = music + amb + np.repeat(voice, 2, axis=1)
+MUSIC = False  # user 1 Dec 2026: no music in the delivered mix — she adds her own
+mixed = (music if MUSIC else 0) + amb + np.repeat(voice, 2, axis=1)
 open("work/mix.f32", "wb").write(mixed.astype(np.float32).tobytes())
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "work/mix.f32",
                 "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", "-ar", str(SR), "-c:a", "libmp3lame", "-b:a", "256k",
