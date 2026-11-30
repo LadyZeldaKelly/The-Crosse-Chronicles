@@ -1,2 +1,3 @@
 ElevenLabs (account 2) flow jExjxqdR1nzGhRLHCWeV "Crosse Chronicles — Frederick"
 61-mateo  test line, node 55fXbF7pTpY7itPfr6FS session lhuUadVVTjZp94nb3P6o gen pglDMDO2ZGxJAYi8mHLw  147 credits
+61-mateo  test 2 (plain 'Veyliana'), node X6xWNmj9ZnkyhRc9bsvk session x0ufcV9jd9xeYavv0pVa gen r8l9C2tLUzLtIwNyIb1K  143 credits (test 1 kept as audio/61-mateo-test1-phonetic.mp3)
