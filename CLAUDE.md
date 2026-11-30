@@ -19,3 +19,4 @@ Project rules for The Crosse Chronicles ONLY. Bunker Annie, The Still Case, True
 - Storyboard (reference only, 1278×688 — too small to use on screen): episodes/frederick/reference/storyboard.webp, 23 panels + title card in 3 acts.
 - Music (user's Suno tracks): public/frederick/music/elegy-for-a-fading-crown.mp3 (3:58) first; throne-of-ash.mp3 (4:17) from where Frederick becomes a tyrant.
 - 30 Nov 2026: waiting for the script, the individual high-resolution images (incl. Lord Reynard reference), any video clips and SFX.
+- 30 Nov 2026: all 61 dialogue lines recorded (flow jExjxqdR1nzGhRLHCWeV, jobs in episodes/frederick/jobs.txt; audio/NN-speaker.mp3), ≈14,650 credits incl. 2 Mateo tests (plain "Veyliana" approved). Speech = 15:03; user approved a ~16 min film. Images pasted in chat do NOT reach disk — user must attach files. Panels 6–16 are low-res storyboard crops → remake proposed (~4,000 credits, test panel 9 first) — awaiting approval.
