@@ -63,3 +63,9 @@ ElevenLabs (account 2) flow jExjxqdR1nzGhRLHCWeV "Crosse Chronicles — Frederic
 59-mateo jVffvCB7dEUOTtUsT829
 60-zelda jfCKOQvz5BjrjDKENkmA
 # punctuation-only fixes in the recorded text: 03 'far' lowercase, 21 'No. And', 23 stray '.', 57 'Indeed.' (words unchanged)
+# ambience loops 10 s, loop=true, 100 credits each (approved ~500)
+amb-countryside node 76SV20V8IBdzy71wAhmX session QTdhgwH1lMvmFwDelivp
+amb-wind        node sCpqWTg8rMPSYXXmVzEe session 1RmZcQYqMhVdAKoWf1Iu
+amb-fire        node DCAOgQ6xS5O1hElLJXMG session sc4hnFMta09pQLUL2oxr
+amb-encampment  node YKhC4zG1adwbiNx2pbbE session NodVX3AI1TX91q1aA4aQ
+amb-supernatural node 2493qjgneR1Uva8d05FX session MNutf5mckYfXJZTk8g99
