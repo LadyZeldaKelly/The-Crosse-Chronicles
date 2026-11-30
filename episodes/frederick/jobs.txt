@@ -83,3 +83,4 @@ p14 session 8CxgfGXiGA8YNKICwJUk 190
 p16 session vioVhJA9N9xDKWJaaFnP 190
 p15 session NIZ3reO8fHs3twBWcFEO 433 (witch+vampire ref)
 # remakes total: test 433 + 3,358 = 3,791 (approved ~4,000)
+p14 remake (no banners, user-approved) session 01OGj5qlkqENxB8oj3tC 190 -> images total 3,981
