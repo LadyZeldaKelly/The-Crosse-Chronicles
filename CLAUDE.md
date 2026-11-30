@@ -13,3 +13,9 @@ Project rules for The Crosse Chronicles ONLY. Bunker Annie, The Still Case, True
 
 ## Status
 - 30 Nov 2026: repo created; waiting for the user's production notes, images, two-voice script and Suno music.
+
+## Episode 1 — "Frederick: The Man Before the Monster" (The Chronicles of Ravenscroft · Conversations with Lord Greggor)
+- Brief: episodes/frederick/production-instructions.md (24 fps, 12–15 min, two off-screen storytellers, no lip sync, 60–90 s opening preview before the full render).
+- Storyboard (reference only, 1278×688 — too small to use on screen): episodes/frederick/reference/storyboard.webp, 23 panels + title card in 3 acts.
+- Music (user's Suno tracks): public/frederick/music/elegy-for-a-fading-crown.mp3 (3:58) first; throne-of-ash.mp3 (4:17) from where Frederick becomes a tyrant.
+- 30 Nov 2026: waiting for the script, the individual high-resolution images (incl. Lord Reynard reference), any video clips and SFX.
