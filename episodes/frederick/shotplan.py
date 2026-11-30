@@ -27,7 +27,6 @@ PLAN = [
     ("08", "img", "p22-greatest-prison", (1.0, 1.1), (0.45, 0.45), {"warm": True}),
     ("09+0.8", "img", "n04-farewell", (1.0, 1.08), (0.55, 0.4), {"cold": True}),
     ("11", "img", "n05-march", (1.0, 1.1), (0.4, 0.45), {"cold": True}),
-    ("11+0.6", "img", "p05-summons-to-war", (1.75, 1.9), (0.5, 0.3), {"cold": True}),    # tight: lion banners out of frame
     ("12", "img", "p10-army-of-sorrow", (1.05, 1.15), (0.5, 0.45), {"cold": True}),
     ("13", "img", "p06-kingdom-falls", (1.0, 1.15), (0.45, 0.35), {"cold": True}),
     ("14", "img", "n06-ruined-village", (1.0, 1.1), (0.5, 0.5), {"cold": True}),
@@ -60,13 +59,12 @@ PLAN = [
     ("42+0.5", "img", "ref/reynard", (1.0, 1.08), (0.45, 0.4), {}),
     ("43", "img", "p17-dangerous-bargain", (1.5, 1.4), (0.68, 0.3), {}),
     ("43+0.75", "img", "n09-witch-hands", (1.2, 1.3), (0.55, 0.4), {"blue": True}),           # skull (bottom-left) out of frame
-    ("45", "img", "p16-the-vessel", (1.25, 1.4), (0.47, 0.5), {"blue": True, "fadeOut": True}),  # tight on the bottle, label text minimised
+    ("45", "img", "p16-the-vessel", (2.0, 2.2), (0.47, 0.3), {"blue": True, "fadeOut": True}),  # tight on the swirling neck: label and book titles out of frame  # tight on the bottle, label text minimised
     # ---------------- ACT III — The Imprisonment of a Soul ----------------
     ("46", "img", "p15-supernatural-alliance", (1.15, 1.05), (0.5, 0.45), {"blue": True}),
     ("47+0.5", "img", "n10-crypt", (1.15, 1.25), (0.6, 0.4), {"blue": True}),
     ("48", "img", "p18-final-confrontation", (1.05, 1.15), (0.5, 0.4), {"cold": True}),
     ("49", "img", "n09-witch-hands", (1.35, 1.45), (0.5, 0.55), {"blue": True}),
-    ("49+0.5", "img", "p16-the-vessel", (1.1, 1.25), (0.47, 0.5), {"blue": True}),
     ("50", "img", "p20-spirit-returns", (1.0, 1.1), (0.5, 0.35), {"blue": True}),
     ("51+0.35", "video", "freddie-end", None, None, {"trim": 0.0}),
     ("52", "img", "n11-spirit-manor", (1.0, 1.12), (0.45, 0.45), {"blue": True}),

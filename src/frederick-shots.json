@@ -230,7 +230,7 @@
    "kind": "img",
    "src": "n05-march",
    "start": 194.49,
-   "end": 206.01,
+   "end": 214.14,
    "zoom": [
     1.0,
     1.1
@@ -243,22 +243,6 @@
   },
   {
    "i": 15,
-   "kind": "img",
-   "src": "p05-summons-to-war",
-   "start": 206.01,
-   "end": 214.14,
-   "zoom": [
-    1.75,
-    1.9
-   ],
-   "focus": [
-    0.5,
-    0.3
-   ],
-   "cold": true
-  },
-  {
-   "i": 16,
    "kind": "img",
    "src": "p10-army-of-sorrow",
    "start": 214.14,
@@ -274,7 +258,7 @@
    "cold": true
   },
   {
-   "i": 17,
+   "i": 16,
    "kind": "img",
    "src": "p06-kingdom-falls",
    "start": 220.75,
@@ -290,7 +274,7 @@
    "cold": true
   },
   {
-   "i": 18,
+   "i": 17,
    "kind": "img",
    "src": "n06-ruined-village",
    "start": 236.56,
@@ -306,7 +290,7 @@
    "cold": true
   },
   {
-   "i": 19,
+   "i": 18,
    "kind": "img",
    "src": "p07-everything-lost",
    "start": 242.58,
@@ -323,7 +307,7 @@
    "memory": true
   },
   {
-   "i": 20,
+   "i": 19,
    "kind": "img",
    "src": "n12-empty-cottage",
    "start": 250.76,
@@ -338,7 +322,7 @@
    ]
   },
   {
-   "i": 21,
+   "i": 20,
    "kind": "img",
    "src": "p09-aftermath",
    "start": 267.29,
@@ -354,7 +338,7 @@
    "cold": true
   },
   {
-   "i": 22,
+   "i": 21,
    "kind": "img",
    "src": "n07-graves",
    "start": 274.17,
@@ -370,7 +354,7 @@
    "cold": true
   },
   {
-   "i": 23,
+   "i": 22,
    "kind": "video",
    "src": "f5",
    "start": 281.5,
@@ -380,7 +364,7 @@
    "trim": 3.0
   },
   {
-   "i": 24,
+   "i": 23,
    "kind": "img",
    "src": "p08-surviving-warriors",
    "start": 293.03,
@@ -397,7 +381,7 @@
    "fadeOut": true
   },
   {
-   "i": 25,
+   "i": 24,
    "kind": "img",
    "src": "p06-kingdom-falls",
    "start": 314.87,
@@ -413,7 +397,7 @@
    "cold": true
   },
   {
-   "i": 26,
+   "i": 25,
    "kind": "img",
    "src": "p09-aftermath",
    "start": 330.6,
@@ -429,7 +413,7 @@
    "cold": true
   },
   {
-   "i": 27,
+   "i": 26,
    "kind": "img",
    "src": "n01-supper",
    "start": 342.936,
@@ -446,7 +430,7 @@
    "memory": true
   },
   {
-   "i": 28,
+   "i": 27,
    "kind": "img",
    "src": "n06-ruined-village",
    "start": 351.61,
@@ -462,7 +446,7 @@
    "cold": true
   },
   {
-   "i": 29,
+   "i": 28,
    "kind": "img",
    "src": "p10-army-of-sorrow",
    "start": 363.74,
@@ -482,7 +466,7 @@
    ]
   },
   {
-   "i": 30,
+   "i": 29,
    "kind": "img",
    "src": "n05-march",
    "start": 386.51,
@@ -498,7 +482,7 @@
    "cold": true
   },
   {
-   "i": 31,
+   "i": 30,
    "kind": "img",
    "src": "p11-transformation",
    "start": 413.89,
@@ -513,7 +497,7 @@
    ]
   },
   {
-   "i": 32,
+   "i": 31,
    "kind": "img",
    "src": "n08-war-council",
    "start": 436.86,
@@ -528,7 +512,7 @@
    ]
   },
   {
-   "i": 33,
+   "i": 32,
    "kind": "img",
    "src": "x-tyrant-castle-gate",
    "start": 447.976,
@@ -544,7 +528,7 @@
    "cold": true
   },
   {
-   "i": 34,
+   "i": 33,
    "kind": "img",
    "src": "p12-frederick-the-great",
    "start": 453.19,
@@ -560,7 +544,7 @@
    "cold": true
   },
   {
-   "i": 35,
+   "i": 34,
    "kind": "img",
    "src": "p14-surrounding-kingdoms",
    "start": 477.32,
@@ -575,7 +559,7 @@
    ]
   },
   {
-   "i": 36,
+   "i": 35,
    "kind": "img",
    "src": "x-tyrant-burning-closeup",
    "start": 490.81,
@@ -590,7 +574,7 @@
    ]
   },
   {
-   "i": 37,
+   "i": 36,
    "kind": "img",
    "src": "n07-graves",
    "start": 503.79,
@@ -606,7 +590,7 @@
    "cold": true
   },
   {
-   "i": 38,
+   "i": 37,
    "kind": "img",
    "src": "n03-shoulders",
    "start": 520.004,
@@ -623,7 +607,7 @@
    "memory": true
   },
   {
-   "i": 39,
+   "i": 38,
    "kind": "img",
    "src": "p13-man-he-once-was",
    "start": 530.93,
@@ -638,7 +622,7 @@
    ]
   },
   {
-   "i": 40,
+   "i": 39,
    "kind": "img",
    "src": "p14-surrounding-kingdoms",
    "start": 560.15,
@@ -653,7 +637,7 @@
    ]
   },
   {
-   "i": 41,
+   "i": 40,
    "kind": "img",
    "src": "n10-crypt",
    "start": 573.88,
@@ -669,7 +653,7 @@
    "blue": true
   },
   {
-   "i": 42,
+   "i": 41,
    "kind": "img",
    "src": "p15-supernatural-alliance",
    "start": 593.21,
@@ -685,7 +669,7 @@
    "blue": true
   },
   {
-   "i": 43,
+   "i": 42,
    "kind": "img",
    "src": "p17-dangerous-bargain",
    "start": 607.18,
@@ -700,7 +684,7 @@
    ]
   },
   {
-   "i": 44,
+   "i": 43,
    "kind": "img",
    "src": "ref/reynard",
    "start": 623.91,
@@ -715,7 +699,7 @@
    ]
   },
   {
-   "i": 45,
+   "i": 44,
    "kind": "img",
    "src": "p17-dangerous-bargain",
    "start": 632.0,
@@ -730,7 +714,7 @@
    ]
   },
   {
-   "i": 46,
+   "i": 45,
    "kind": "img",
    "src": "n09-witch-hands",
    "start": 648.86,
@@ -746,24 +730,24 @@
    "blue": true
   },
   {
-   "i": 47,
+   "i": 46,
    "kind": "img",
    "src": "p16-the-vessel",
    "start": 658.5,
    "end": 664.94,
    "zoom": [
-    1.25,
-    1.4
+    2.0,
+    2.2
    ],
    "focus": [
     0.47,
-    0.5
+    0.3
    ],
    "blue": true,
    "fadeOut": true
   },
   {
-   "i": 48,
+   "i": 47,
    "kind": "img",
    "src": "p15-supernatural-alliance",
    "start": 664.94,
@@ -779,7 +763,7 @@
    "blue": true
   },
   {
-   "i": 49,
+   "i": 48,
    "kind": "img",
    "src": "n10-crypt",
    "start": 698.67,
@@ -795,7 +779,7 @@
    "blue": true
   },
   {
-   "i": 50,
+   "i": 49,
    "kind": "img",
    "src": "p18-final-confrontation",
    "start": 711.76,
@@ -811,11 +795,11 @@
    "cold": true
   },
   {
-   "i": 51,
+   "i": 50,
    "kind": "img",
    "src": "n09-witch-hands",
    "start": 720.13,
-   "end": 732.45,
+   "end": 745.22,
    "zoom": [
     1.35,
     1.45
@@ -827,23 +811,7 @@
    "blue": true
   },
   {
-   "i": 52,
-   "kind": "img",
-   "src": "p16-the-vessel",
-   "start": 732.45,
-   "end": 745.22,
-   "zoom": [
-    1.1,
-    1.25
-   ],
-   "focus": [
-    0.47,
-    0.5
-   ],
-   "blue": true
-  },
-  {
-   "i": 53,
+   "i": 51,
    "kind": "img",
    "src": "p20-spirit-returns",
    "start": 745.22,
@@ -859,7 +827,7 @@
    "blue": true
   },
   {
-   "i": 54,
+   "i": 52,
    "kind": "video",
    "src": "freddie-end",
    "start": 769.33,
@@ -869,7 +837,7 @@
    "trim": 0.0
   },
   {
-   "i": 55,
+   "i": 53,
    "kind": "img",
    "src": "n11-spirit-manor",
    "start": 784.6,
@@ -885,7 +853,7 @@
    "blue": true
   },
   {
-   "i": 56,
+   "i": 54,
    "kind": "img",
    "src": "p23-frederick-the-man",
    "start": 799.77,
@@ -900,7 +868,7 @@
    ]
   },
   {
-   "i": 57,
+   "i": 55,
    "kind": "img",
    "src": "ref/reynard",
    "start": 811.12,
@@ -915,7 +883,7 @@
    ]
   },
   {
-   "i": 58,
+   "i": 56,
    "kind": "img",
    "src": "p21-connection-to-reynard",
    "start": 824.36,
@@ -930,7 +898,7 @@
    ]
   },
   {
-   "i": 59,
+   "i": 57,
    "kind": "img",
    "src": "n11-spirit-manor",
    "start": 838.05,
@@ -946,7 +914,7 @@
    "blue": true
   },
   {
-   "i": 60,
+   "i": 58,
    "kind": "img",
    "src": "p04-peaceful-existence",
    "start": 849.78,
@@ -963,7 +931,7 @@
    "memory": true
   },
   {
-   "i": 61,
+   "i": 59,
    "kind": "img",
    "src": "p22-greatest-prison",
    "start": 879.974,
@@ -979,7 +947,7 @@
    "warm": true
   },
   {
-   "i": 62,
+   "i": 60,
    "kind": "img",
    "src": "p02-family-portrait",
    "start": 889.8,
@@ -996,7 +964,7 @@
    "memory": true
   },
   {
-   "i": 63,
+   "i": 61,
    "kind": "img",
    "src": "p20-spirit-returns",
    "start": 904.08,
@@ -1012,7 +980,7 @@
    "blue": true
   },
   {
-   "i": 64,
+   "i": 62,
    "kind": "img",
    "src": "p23-frederick-the-man",
    "start": 922.168,
@@ -1028,7 +996,7 @@
    "fadeOut": true
   },
   {
-   "i": 65,
+   "i": 63,
    "kind": "card",
    "src": "logo",
    "start": 948.22,
@@ -1037,7 +1005,7 @@
    "focus": null
   },
   {
-   "i": 66,
+   "i": 64,
    "kind": "card",
    "src": "statements",
    "start": 954.22,
@@ -1046,7 +1014,7 @@
    "focus": null
   },
   {
-   "i": 67,
+   "i": 65,
    "kind": "video",
    "src": "end",
    "start": 965.22,
@@ -1056,7 +1024,7 @@
    "trim": 0.0
   },
   {
-   "i": 68,
+   "i": 66,
    "kind": "card",
    "src": "credits",
    "start": 975.22,
