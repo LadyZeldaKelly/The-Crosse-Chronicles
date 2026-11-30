@@ -9,7 +9,7 @@ import numpy as np
 SR = 48000
 off = json.load(open("clip-offsets.json"))
 L = off["lines"]
-ENDING = 30.0                    # closing statements + end clip + credits after the last line
+ENDING = 36.0                    # logo + closing statements + end clip + credits after the last line
 VOICE_END = L[-1]["start"] + L[-1]["dur"]
 TOTAL = VOICE_END + ENDING
 act3 = next(l["start"] for l in L if "Act III" in l["act"])
