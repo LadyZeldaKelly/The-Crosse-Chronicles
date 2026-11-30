@@ -735,7 +735,7 @@
   },
   {
    "i": 46,
-   "kind": "missing",
+   "kind": "img",
    "src": "p20-spirit-returns",
    "start": 745.22,
    "end": 769.33,
@@ -745,7 +745,7 @@
    ],
    "focus": [
     0.5,
-    0.4
+    0.35
    ],
    "blue": true
   },
@@ -761,17 +761,17 @@
   },
   {
    "i": 48,
-   "kind": "missing",
+   "kind": "img",
    "src": "p20-spirit-returns",
    "start": 784.6,
    "end": 811.12,
    "zoom": [
-    1.1,
-    1.2
+    1.12,
+    1.24
    ],
    "focus": [
-    0.5,
-    0.4
+    0.48,
+    0.3
    ],
    "blue": true
   },
@@ -792,16 +792,16 @@
   },
   {
    "i": 50,
-   "kind": "missing",
+   "kind": "img",
    "src": "p21-connection-to-reynard",
    "start": 827.008,
    "end": 849.78,
    "zoom": [
-    1.0,
-    1.1
+    1.22,
+    1.3
    ],
    "focus": [
-    0.5,
+    0.42,
     0.4
    ]
   },
@@ -824,7 +824,7 @@
   },
   {
    "i": 52,
-   "kind": "missing",
+   "kind": "img",
    "src": "p22-greatest-prison",
    "start": 879.974,
    "end": 889.8,
@@ -833,8 +833,8 @@
     1.1
    ],
    "focus": [
-    0.5,
-    0.5
+    0.4,
+    0.45
    ],
    "warm": true
   },
@@ -843,7 +843,7 @@
    "kind": "img",
    "src": "p02-family-portrait",
    "start": 889.8,
-   "end": 913.6,
+   "end": 904.08,
    "zoom": [
     1.3,
     1.38
@@ -857,39 +857,53 @@
   },
   {
    "i": 54,
-   "kind": "missing",
-   "src": "p23-frederick-the-man",
-   "start": 913.6,
-   "end": 937.85,
+   "kind": "img",
+   "src": "p20-spirit-returns",
+   "start": 904.08,
+   "end": 922.168,
    "zoom": [
-    1.0,
-    1.12
+    1.25,
+    1.35
    ],
    "focus": [
     0.5,
-    0.4
+    0.3
    ],
    "blue": true
   },
   {
    "i": 55,
-   "kind": "missing",
+   "kind": "img",
+   "src": "p23-frederick-the-man",
+   "start": 922.168,
+   "end": 937.85,
+   "zoom": [
+    1.2,
+    1.3
+   ],
+   "focus": [
+    0.52,
+    0.35
+   ]
+  },
+  {
+   "i": 56,
+   "kind": "img",
    "src": "p23-frederick-the-man",
    "start": 937.85,
    "end": 948.22,
    "zoom": [
-    1.12,
-    1.2
+    1.32,
+    1.42
    ],
    "focus": [
     0.5,
-    0.35
+    0.3
    ],
-   "blue": true,
    "fadeOut": true
   },
   {
-   "i": 56,
+   "i": 57,
    "kind": "card",
    "src": "logo",
    "start": 948.22,
@@ -898,7 +912,7 @@
    "focus": null
   },
   {
-   "i": 57,
+   "i": 58,
    "kind": "card",
    "src": "statements",
    "start": 954.22,
@@ -907,7 +921,7 @@
    "focus": null
   },
   {
-   "i": 58,
+   "i": 59,
    "kind": "video",
    "src": "end",
    "start": 965.22,
@@ -917,7 +931,7 @@
    "trim": 0.0
   },
   {
-   "i": 59,
+   "i": 60,
    "kind": "card",
    "src": "credits",
    "start": 975.22,
