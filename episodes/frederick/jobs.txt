@@ -1,3 +1,65 @@
 ElevenLabs (account 2) flow jExjxqdR1nzGhRLHCWeV "Crosse Chronicles — Frederick"
 61-mateo  test line, node 55fXbF7pTpY7itPfr6FS session lhuUadVVTjZp94nb3P6o gen pglDMDO2ZGxJAYi8mHLw  147 credits
 61-mateo  test 2 (plain 'Veyliana'), node X6xWNmj9ZnkyhRc9bsvk session x0ufcV9jd9xeYavv0pVa gen r8l9C2tLUzLtIwNyIb1K  143 credits (test 1 kept as audio/61-mateo-test1-phonetic.mp3)
+# full dialogue, 1 take each (line -> session)
+01-mateo vK4eXUPbRpc7ZsFaLL3m
+02-zelda maVuHEwsd7pUn8eUcEOC
+03-mateo T14djr50lOlmvkHABNyh
+04-zelda U2XzzgK1CN1rEUCx8Lpi
+05-mateo hte2Lvoqr8mDiobJt4bD
+06-zelda t0D7NjgUJuMhfe16oJ1Y
+07-mateo zaFO1qGOFIR4nfm8iCUu
+08-zelda j3Xkh6bB4WOJ2OlBGR5p
+09-mateo uTQLVjyin65U0uhiCOdC
+10-zelda A9nlUzWYzk6aj3IaMBoz
+11-mateo SVnCTMP64uiAuXzf4nLA
+12-zelda TOXHqPwaMyMzt0KZZXie
+13-mateo T2phsLK2v9otiHEkHhs5
+14-zelda 4vtnUcKnos0nJf1pYRp4
+15-mateo VP8H4GpOvR5iBZonmHuZ
+16-zelda shmyh8IElZuAcldIP1xO
+17-mateo I9WT5qnEQKdNk7pIr10O
+18-zelda PAm2F6l4KmPoC3H1bnj8
+19-mateo 0gvsxc4sg3sHD8vPXSOZ
+20-zelda RxP4x1v0qlYJHfdJN7iD
+21-mateo aRrV0Y8dFgsaMFfsrXMi
+22-zelda clZDRSTybetgVMrNV90l
+23-mateo KMEycMrZDcqMp3zSM9Yu
+24-zelda tzEzPcMFPAeeQMNOtIRr
+25-mateo wqlmXHvIpk9zbRUFucbl
+26-zelda Y3Fbtm3fDdkeSMq3NlcH
+27-mateo c0jsi5m7qD4UXScdwtqk
+28-zelda PXb92pCAt4zcOJz2uk8B
+29-mateo GHZOuJyEX4Lqxge0Lnk6
+30-zelda K8TUxHcKCHbQTZai1v8J
+31-mateo jni7N6AP2qfGFkOWGVCO
+32-zelda sxLR7etHYGYC5fnbXLf7
+33-mateo K5x6grc6kq2R8ynqBk1Z
+34-zelda dzmdB49KeYJEdxAdnnDr
+35-mateo 3HcSB7aZSXjVtQPMcUxP
+36-zelda lwDEjl1dIGfxSPoOezpI
+37-mateo udLcsiOUfhsgNt0uz8zV
+38-zelda j0yTuYj2csm4yVmWRjWJ
+39-mateo C3dBJ7pruTVyKrAFb2Vo
+40-zelda WorBjBUF8zLDM66TD1cN
+41-mateo eMZM80X8KQMh7EF1JaO6
+42-zelda 5FrIYUsFx25c8PCC7ZQ5
+43-mateo CR7QUHNEJbAsknAHXwSE
+44-zelda KirZj5ekH5njs2q3NpEF
+45-mateo hoGsyZX5KGdv1hF2i8nN
+46-zelda 3Se0MUKZhMjwT5y7W2k2
+47-mateo 2aRYUKY7ewQ6rjUPRU94
+48-zelda B39M1UI55ZERKHibasmc
+49-mateo OMkJzyFc9EZrc97cVNdB
+50-zelda feyHFrOtIfV88TpEUWtG
+51-mateo tZwgxpjUoc5xp4rB1vpg
+52-zelda bZYy7FpYyGAOA0FCi8gv
+53-mateo igBsu6obp8oD4qndhq4b
+54-zelda GeHnRPQFHUk8HiZgaaXW
+55-mateo 6GLRv6erWMSv9ofj6LHc
+56-zelda mioabg22oOYIZaDgSjTb
+57-mateo RCPVVc8olk3pzBJjLOTQ
+58-zelda ngitW991jrIfGJ31TYkl
+59-mateo jVffvCB7dEUOTtUsT829
+60-zelda jfCKOQvz5BjrjDKENkmA
+# punctuation-only fixes in the recorded text: 03 'far' lowercase, 21 'No. And', 23 stray '.', 57 'Indeed.' (words unchanged)
