@@ -71,3 +71,15 @@ amb-encampment  node YKhC4zG1adwbiNx2pbbE session NodVX3AI1TX91q1aA4aQ
 amb-supernatural node 2493qjgneR1Uva8d05FX session MNutf5mckYfXJZTk8g99
 # references: Frederick master asset 0nhxo3kG0J1nszXWpdmU node AHHqnUxXq3UQjwzaZuNY
 # image remakes (approved ~4,000): p09 test node GEzycmnp70s7OSBh7eKZ session bxKIJmbbPMre5BLBqbv4 433
+# witch+vampire reference asset g9XyFu30J5fO4gqNIdaS node lEgXupa9pKi1l2sbTLSO (frame from freddie-end.mp4)
+p06 session tVb1NhN9MAiEHokkNIcV 190
+p07 session 0uHN9v7pUbCXdEulJuD0 190
+p08 session z61MW1fwecouvHOAqNJ9 433
+p10 session XHVEsHihVuuf2CEVpH7R 433
+p11 session cDGoTvAl213pCOi2y6nO 433
+p12 session cNAOYpRt8ayQdJncTwjs 433
+p13 session 1uk4PSTWcTlbs55uhnhq 433
+p14 session 8CxgfGXiGA8YNKICwJUk 190
+p16 session vioVhJA9N9xDKWJaaFnP 190
+p15 session NIZ3reO8fHs3twBWcFEO 433 (witch+vampire ref)
+# remakes total: test 433 + 3,358 = 3,791 (approved ~4,000)
