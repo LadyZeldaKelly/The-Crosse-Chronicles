@@ -69,3 +69,5 @@ amb-wind        node sCpqWTg8rMPSYXXmVzEe session 1RmZcQYqMhVdAKoWf1Iu
 amb-fire        node DCAOgQ6xS5O1hElLJXMG session sc4hnFMta09pQLUL2oxr
 amb-encampment  node YKhC4zG1adwbiNx2pbbE session NodVX3AI1TX91q1aA4aQ
 amb-supernatural node 2493qjgneR1Uva8d05FX session MNutf5mckYfXJZTk8g99
+# references: Frederick master asset 0nhxo3kG0J1nszXWpdmU node AHHqnUxXq3UQjwzaZuNY
+# image remakes (approved ~4,000): p09 test node GEzycmnp70s7OSBh7eKZ session bxKIJmbbPMre5BLBqbv4 433
